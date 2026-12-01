@@ -113,6 +113,6 @@ snapshot_date,tier,tier_floor_model,cheapest_model,litellm_key,served_by,input_u
 2026-11-01,GPT-4 class,gpt-4-0314,gpt-oss-20b,deepinfra/openai/gpt-oss-20b,DeepInfra,0.03,0.14,0.0575
 2026-11-01,GPT-4o class,gpt-4o-2024-05-13,gpt-oss-120b,deepinfra/openai/gpt-oss-120b,DeepInfra,0.037,0.17,0.0703
 2026-11-01,Gemini 2.5 Pro class,gemini-2.5-pro,gemma-4-31b,deepinfra/google/gemma-4-31B-it-turbo,DeepInfra,0.09,0.34,0.1525
-2026-11-12,GPT-4 class,gpt-4-0314,gpt-oss-20b,deepinfra/openai/gpt-oss-20b,DeepInfra,0.03,0.14,0.0575
-2026-11-12,GPT-4o class,gpt-4o-2024-05-13,gpt-oss-120b,deepinfra/openai/gpt-oss-120b,DeepInfra,0.037,0.17,0.0703
-2026-11-12,Gemini 2.5 Pro class,gemini-2.5-pro,gemma-4-31b,deepinfra/google/gemma-4-31B-it-turbo,DeepInfra,0.09,0.34,0.1525
+2026-12-01,GPT-4 class,gpt-4-0314,gpt-oss-20b,deepinfra/openai/gpt-oss-20b,DeepInfra,0.03,0.14,0.0575
+2026-12-01,GPT-4o class,gpt-4o-2024-05-13,gpt-oss-120b,deepinfra/openai/gpt-oss-120b,DeepInfra,0.037,0.17,0.0703
+2026-12-01,Gemini 2.5 Pro class,gemini-2.5-pro,gemma-4-31b,deepinfra/google/gemma-4-31B-it-turbo,DeepInfra,0.09,0.34,0.1525

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-13",
+  "generated": "2026-12-01",
   "tools": {
     "zapier": {
       "name": "Zapier",
       "url": "https://zapier.com/pricing",
-      "snapshots": 29,
+      "snapshots": 32,
       "first": "2025-05-04",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0/mo $19 $20/mo $50/mo $69/mo",
@@ -60,8 +60,8 @@
         {
           "key": "$0/month $13.33/month $160 $19.99/month $33.33/month $400 $66.67/month $69/month $800",
           "from": "2026-07-01",
-          "until": "2026-11-13",
-          "confirmations": 15,
+          "until": "2026-12-01",
+          "confirmations": 18,
           "source": "https://web.archive.org/web/20260701130346/https://zapier.com/pricing",
           "prices": [
             "$0/month",
@@ -122,9 +122,9 @@
     "n8n": {
       "name": "n8n",
       "url": "https://n8n.io/pricing/",
-      "snapshots": 33,
+      "snapshots": 36,
       "first": "2024-01-08",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$5",
@@ -227,8 +227,8 @@
         {
           "key": "20€/mo 50€/mo 667€/mo",
           "from": "2026-09-11",
-          "until": "2026-11-13",
-          "confirmations": 12,
+          "until": "2026-12-01",
+          "confirmations": 15,
           "source": "https://n8n.io/pricing/",
           "prices": [
             "20€/mo",
@@ -251,9 +251,9 @@
     "activepieces": {
       "name": "Activepieces",
       "url": "https://www.activepieces.com/pricing",
-      "snapshots": 38,
+      "snapshots": 41,
       "first": "2024-01-09",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0 $1.5 $10/user $10permonth $249 $299/mo $299permonth $5/user $5permonth",
@@ -458,8 +458,8 @@
         {
           "key": "$0 $20 $20/mo $200 $200/mo $36",
           "from": "2026-09-22",
-          "until": "2026-11-13",
-          "confirmations": 10,
+          "until": "2026-12-01",
+          "confirmations": 13,
           "source": "https://www.activepieces.com/pricing",
           "prices": [
             "$0",
@@ -485,9 +485,9 @@
     "pipedream": {
       "name": "Pipedream",
       "url": "https://pipedream.com/pricing",
-      "snapshots": 33,
+      "snapshots": 36,
       "first": "2024-01-12",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0/mo $1188 $19/mo $228 $49/mo $588 $99/mo",
@@ -595,8 +595,8 @@
         {
           "key": "$0 $0.012 $150permonth $2 $2permonth $2peruser $99permonth",
           "from": "2026-10-06",
-          "until": "2026-11-13",
-          "confirmations": 8,
+          "until": "2026-12-01",
+          "confirmations": 11,
           "source": "https://pipedream.com/pricing",
           "prices": [
             "$0",
@@ -623,9 +623,9 @@
     "gumloop": {
       "name": "Gumloop",
       "url": "https://www.gumloop.com/pricing",
-      "snapshots": 37,
+      "snapshots": 40,
       "first": "2024-06-12",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0/month $297/month $97/month",
@@ -761,8 +761,8 @@
         {
           "key": "$37/month",
           "from": "2026-10-13",
-          "until": "2026-11-13",
-          "confirmations": 7,
+          "until": "2026-12-01",
+          "confirmations": 10,
           "source": "https://www.gumloop.com/pricing",
           "prices": [
             "$37/month"
@@ -783,9 +783,9 @@
     "lindy": {
       "name": "Lindy",
       "url": "https://www.lindy.ai/pricing",
-      "snapshots": 30,
+      "snapshots": 33,
       "first": "2024-04-13",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0 $199/mo $49/mo $99/mo",
@@ -1006,15 +1006,88 @@
             "Try for free Everything in Free, and:",
             "Credits pooled across your whole team"
           ]
+        },
+        {
+          "key": "$0 $10 $149.99 $199.99 $1999.90 $29.99 $29.99/mo $29.99peruser $299.99 $39.99 $399.98 $49.99 $50 $59.99 $599.97 $79.99 $99.99 $999.95",
+          "from": "2026-11-17",
+          "until": "2026-11-24",
+          "confirmations": 2,
+          "source": "https://www.lindy.ai/pricing",
+          "prices": [
+            "$0",
+            "$10",
+            "$149.99",
+            "$199.99",
+            "$1999.90",
+            "$29.99",
+            "$29.99/mo",
+            "$29.99peruser",
+            "$299.99",
+            "$39.99",
+            "$399.98",
+            "$49.99",
+            "$50",
+            "$59.99",
+            "$599.97",
+            "$79.99",
+            "$99.99",
+            "$999.95"
+          ],
+          "plans": [
+            "Log in Try for free",
+            "Start with $50 in free credits.",
+            "Free",
+            "$50 in credits for free",
+            "Free credits last 7 days",
+            "Team",
+            "Small teams",
+            "Growing teams"
+          ]
+        },
+        {
+          "key": "$0 $10 $149.99 $199.99 $1999.90 $299.99 $399.98 $49.99 $49.99/mo $49.99peruser $50 $59.99 $599.97 $69.99 $79.99 $99.99 $999.95",
+          "from": "2026-12-01",
+          "until": "2026-12-01",
+          "confirmations": 1,
+          "source": "https://www.lindy.ai/pricing",
+          "prices": [
+            "$0",
+            "$10",
+            "$149.99",
+            "$199.99",
+            "$1999.90",
+            "$299.99",
+            "$399.98",
+            "$49.99",
+            "$49.99/mo",
+            "$49.99peruser",
+            "$50",
+            "$59.99",
+            "$599.97",
+            "$69.99",
+            "$79.99",
+            "$99.99",
+            "$999.95"
+          ],
+          "plans": [
+            "Pricing Enterprise Resources Resources",
+            "Log in Try for free",
+            "Start with $50 in free credits.",
+            "Free",
+            "$50 in credits for free",
+            "Free credits last 7 days",
+            "Team",
+            "Small teams"
+          ]
         }
       ]
     },
     "relevanceai": {
       "name": "Relevance AI",
       "url": "https://relevanceai.com/pricing",
-      "snapshots": 27,
+      "snapshots": 29,
       "first": "2024-03-13",
-      "last": "2026-05-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0 $100 $199 $2 $599",
@@ -1221,6 +1294,26 @@
             "Enterprise",
             "Everything in Team"
           ]
+        },
+        {
+          "key": "$7",
+          "from": "2026-11-24",
+          "until": "2026-12-01",
+          "confirmations": 2,
+          "source": "https://relevanceai.com/pricing",
+          "prices": [
+            "$7"
+          ],
+          "plans": [
+            "Academy Free self-paced courses.",
+            "Company Careers Join our team.",
+            "Enterprise",
+            "Unlimited agents & tools",
+            "Unlimited users & projects",
+            "Unlimited workforces",
+            "Enterprise triggers",
+            "Book a demo Try for free"
+          ]
         }
       ]
     },
@@ -1420,9 +1513,9 @@
     "botpress": {
       "name": "Botpress",
       "url": "https://botpress.com/pricing",
-      "snapshots": 29,
+      "snapshots": 32,
       "first": "2024-03-02",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0 $1 $1/month $10 $10/month $100 $100/month $1000 $1000/month $2 $25 $25/month $37 $495 $5",
@@ -1836,8 +1929,8 @@
         {
           "key": "$0 $0.10 $0.50 $0.65 $150 $150/mo $25 $40/mo $50 $65 $750/mo",
           "from": "2026-08-24",
-          "until": "2026-11-13",
-          "confirmations": 14,
+          "until": "2026-12-01",
+          "confirmations": 17,
           "source": "https://web.archive.org/web/20260824212612/https://botpress.com/pricing",
           "prices": [
             "$0",
@@ -1868,9 +1961,9 @@
     "stack-ai": {
       "name": "Stack AI",
       "url": "https://www.stack-ai.com/pricing",
-      "snapshots": 27,
+      "snapshots": 30,
       "first": "2024-01-14",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0/month $199/month $899/month",
@@ -1935,8 +2028,8 @@
         {
           "key": "$0 $0/month",
           "from": "2026-09-22",
-          "until": "2026-11-13",
-          "confirmations": 9,
+          "until": "2026-12-01",
+          "confirmations": 12,
           "source": "https://www.stack-ai.com/pricing",
           "prices": [
             "$0",
@@ -1958,9 +2051,9 @@
     "dify": {
       "name": "Dify",
       "url": "https://dify.ai/pricing",
-      "snapshots": 39,
+      "snapshots": 42,
       "first": "2024-01-13",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$159 $59",
@@ -2033,8 +2126,8 @@
         {
           "key": "$159 $590",
           "from": "2026-07-08",
-          "until": "2026-11-13",
-          "confirmations": 14,
+          "until": "2026-12-01",
+          "confirmations": 17,
           "source": "https://web.archive.org/web/20260708111510/https://dify.ai/pricing",
           "prices": [
             "$159",
@@ -2056,9 +2149,9 @@
     "vellum": {
       "name": "Vellum",
       "url": "https://www.vellum.ai/pricing",
-      "snapshots": 24,
+      "snapshots": 27,
       "first": "2024-05-26",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$5",
@@ -2170,8 +2263,8 @@
         {
           "key": "$1 $100/month $200/month $30/month",
           "from": "2026-09-11",
-          "until": "2026-11-13",
-          "confirmations": 11,
+          "until": "2026-12-01",
+          "confirmations": 14,
           "source": "https://www.vellum.ai/pricing",
           "prices": [
             "$1",
@@ -2189,9 +2282,9 @@
     "taskade": {
       "name": "Taskade",
       "url": "https://www.taskade.com/pricing",
-      "snapshots": 41,
+      "snapshots": 44,
       "first": "2024-01-03",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$12 $16peruser $19permonth $20 $39 $8peruser",
@@ -2643,8 +2736,8 @@
         {
           "key": "$0/mo $10/mo $100/mo $120 $1200 $25/mo $300 $6/mo $72",
           "from": "2026-11-03",
-          "until": "2026-11-13",
-          "confirmations": 3,
+          "until": "2026-12-01",
+          "confirmations": 6,
           "source": "https://www.taskade.com/pricing",
           "prices": [
             "$0/mo",
@@ -2806,9 +2899,9 @@
     "gravity": {
       "name": "Gravity",
       "url": "https://gravity.fast/pricing?geo=row",
-      "snapshots": 11,
+      "snapshots": 14,
       "first": "2026-09-11",
-      "last": "2026-11-13",
+      "last": "2026-12-01",
       "periods": [
         {
           "key": "$0 $20 $20/mo $20/month",
@@ -2883,8 +2976,8 @@
         {
           "key": "$0/month $100/month $15/mo $15/month $20/month",
           "from": "2026-11-12",
-          "until": "2026-11-13",
-          "confirmations": 2,
+          "until": "2026-11-17",
+          "confirmations": 3,
           "source": "https://gravity.fast/pricing?geo=row",
           "prices": [
             "$0/month",
@@ -2900,6 +2993,32 @@
             "3 free runs",
             "Unlimited tool connections",
             "Unlimited automated agents",
+            "Try your first agent free",
+            "Get started free Explore agents"
+          ]
+        },
+        {
+          "key": "$12/month $135/month $15 $15/mo $25 $38/month $50 $63/month $7",
+          "from": "2026-11-24",
+          "until": "2026-12-01",
+          "confirmations": 2,
+          "source": "https://gravity.fast/pricing?geo=row",
+          "prices": [
+            "$12/month",
+            "$135/month",
+            "$15",
+            "$15/mo",
+            "$25",
+            "$38/month",
+            "$50",
+            "$63/month",
+            "$7"
+          ],
+          "plans": [
+            "Unlimited tool connections",
+            "Unlimited automated agents",
+            "Auto Pilot Plus",
+            "New to Gravity? Your first run is free.",
             "Try your first agent free",
             "Get started free Explore agents"
           ]
